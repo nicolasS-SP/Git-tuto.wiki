@@ -23,7 +23,7 @@ Pour modifier le repo suivez ces étapes :
 * Supprimer la branche (clic droit sur la branche dans la liste des branches puis "Delete branch")
 
 ### Commit
-Pour que les modifications apportées puissent être envoyées sur le serveur du repo il faut tout d'abord les "commit". C'est à dire indiquer à git les fichiers qui seront envoyées (dans notre cas) lors du "pull request".  
+Pour que les modifications apportées puissent être envoyées sur le serveur du repo il faut tout d'abord les "commit". C'est à dire indiquer à git les fichiers qui seront envoyées lors du "push".  
 Pour pouvoir "commit" une modification d'un fichier, il faut tout d'abord que ce fichier soit "staged" par git (c'est à dire indiquer à git quels sont les fichiers dont il faut récupérer les modifications).  
 Les fichiers "staged" et "unstaged" qui ont été modifié depuis le dernier "commit" sont disponible sur Sourcetree dans le graph dans "Uncommited changes" ou dans "File Status" / "Working Copy".  
 Un clic sur un fichier vous permet de voir un "diff" entre votre fichier en local et le fichier dans le dernier "commit" (Git compare les fichiers lignes par lignes).  
